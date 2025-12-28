@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "207664631322",
+    "project_id": "feely-6d820",
+    "storage_bucket": "feely-6d820.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207664631322:android:4e39de4745bfaa86e60ba3",
+        "android_client_info": {
+          "package_name": "com.mycompany.feelymvp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpW8viG1r6RRMnW8unqJHyRTOhA94yZyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207664631322:android:7d35d4c6d46f2520e60ba3",
+        "android_client_info": {
+          "package_name": "feely.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpW8viG1r6RRMnW8unqJHyRTOhA94yZyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207664631322:android:bc04adcd29833251e60ba3",
+        "android_client_info": {
+          "package_name": "feely.ff.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpW8viG1r6RRMnW8unqJHyRTOhA94yZyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
